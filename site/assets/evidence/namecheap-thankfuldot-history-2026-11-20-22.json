@@ -1,0 +1,100 @@
+{
+  "record_type": "historical_official_source_observations_not_checkout_tests",
+  "prepared_on": "2026-11-29",
+  "notice": "Assembly date only; no new Namecheap request or verification. Original checked_at values retained. Not a current offer listing.",
+  "samples": [
+    {
+      "archive_file": "daily-2026-11-21.json",
+      "archive_sha256": "bf392b9989614fb3bed417d4783a8c50de36364118cc765e2537dd00bfa2413e",
+      "source": {
+        "checked_at": "2026-11-20T15:46:49+00:00",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "status": "officially_observed",
+        "robots": "permitted",
+        "final_url": "https://www.namecheap.com/promos/coupons/",
+        "http_status": 200,
+        "text_sha256": "96c1db6139f4aa1db1ef82b39b81f5b6c6e026b245a349ad3184b7ae7aad4697",
+        "offers": 1
+      },
+      "offer": {
+        "brand": "namecheap",
+        "product": "Domain registration / transfer",
+        "code": "THANKFULDOT",
+        "discount": "Discounted registration and transfer",
+        "terms": "Promotional price applies to first-year registrations and transfers only and is not applicable for premium or aftermarket domains. Prices vary by TLD; see the official table.",
+        "source_start_date": "2026-11-01",
+        "source_end_date": "2026-11-30",
+        "valid_until": null,
+        "withdraw_at": "2026-11-30T00:00:00+00:00",
+        "expiry_note": "Valid November 1 - November 30, 2026; timezone not verified. Conservatively removed at 00:00 UTC on the listed end date; while supplies last.",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "checked_at": "2026-11-20T15:46:49+00:00",
+        "status": "officially_observed",
+        "checkout_status": "not verified",
+        "evidence": "Discounted registration and transfer / THANKFULDOT / Valid November 1 - November 30, 2026"
+      }
+    },
+    {
+      "archive_file": "daily-2026-11-22.json",
+      "archive_sha256": "e969bf4ac154e12a37505d9c3aa15c229d72a9c690a164f89887b4d6c907caa0",
+      "source": {
+        "checked_at": "2026-11-21T14:56:29+00:00",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "status": "officially_observed",
+        "robots": "permitted",
+        "final_url": "https://www.namecheap.com/promos/coupons/",
+        "http_status": 200,
+        "text_sha256": "96c1db6139f4aa1db1ef82b39b81f5b6c6e026b245a349ad3184b7ae7aad4697",
+        "offers": 1
+      },
+      "offer": {
+        "brand": "namecheap",
+        "product": "Domain registration / transfer",
+        "code": "THANKFULDOT",
+        "discount": "Discounted registration and transfer",
+        "terms": "Promotional price applies to first-year registrations and transfers only and is not applicable for premium or aftermarket domains. Prices vary by TLD; see the official table.",
+        "source_start_date": "2026-11-01",
+        "source_end_date": "2026-11-30",
+        "valid_until": null,
+        "withdraw_at": "2026-11-30T00:00:00+00:00",
+        "expiry_note": "Valid November 1 - November 30, 2026; timezone not verified. Conservatively removed at 00:00 UTC on the listed end date; while supplies last.",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "checked_at": "2026-11-21T14:56:29+00:00",
+        "status": "officially_observed",
+        "checkout_status": "not verified",
+        "evidence": "Discounted registration and transfer / THANKFULDOT / Valid November 1 - November 30, 2026"
+      }
+    },
+    {
+      "archive_file": "daily-2026-11-23.json",
+      "archive_sha256": "075ff6d74eb6c7599090607c28c08e87f57a5295141a405971d5c6c3d3607d24",
+      "source": {
+        "checked_at": "2026-11-22T14:55:11+00:00",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "status": "officially_observed",
+        "robots": "permitted",
+        "final_url": "https://www.namecheap.com/promos/coupons/",
+        "http_status": 200,
+        "text_sha256": "96c1db6139f4aa1db1ef82b39b81f5b6c6e026b245a349ad3184b7ae7aad4697",
+        "offers": 1
+      },
+      "offer": {
+        "brand": "namecheap",
+        "product": "Domain registration / transfer",
+        "code": "THANKFULDOT",
+        "discount": "Discounted registration and transfer",
+        "terms": "Promotional price applies to first-year registrations and transfers only and is not applicable for premium or aftermarket domains. Prices vary by TLD; see the official table.",
+        "source_start_date": "2026-11-01",
+        "source_end_date": "2026-11-30",
+        "valid_until": null,
+        "withdraw_at": "2026-11-30T00:00:00+00:00",
+        "expiry_note": "Valid November 1 - November 30, 2026; timezone not verified. Conservatively removed at 00:00 UTC on the listed end date; while supplies last.",
+        "source_url": "https://www.namecheap.com/promos/coupons/",
+        "checked_at": "2026-11-22T14:55:11+00:00",
+        "status": "officially_observed",
+        "checkout_status": "not verified",
+        "evidence": "Discounted registration and transfer / THANKFULDOT / Valid November 1 - November 30, 2026"
+      }
+    }
+  ]
+}
