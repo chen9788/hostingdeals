@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:41:37+00:00",
+  "generated_at": "2026-11-30T19:29:00+00:00",
   "observed_offers": 3,
   "provider_status": {
     "digitalocean": "ok",
@@ -10,7 +10,7 @@
     "namecheap": "not_checked_paused_by_owner",
     "godaddy": "robots_unavailable_or_disallowed",
     "hostinger": "no_extractable_offer",
-    "siteground": "no_extractable_offer",
+    "siteground": "unavailable",
     "bluehost": "robots_unavailable_or_disallowed",
     "hostgator": "robots_unavailable_or_disallowed",
     "kinsta": "ok",
