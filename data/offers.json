@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T19:29:00+00:00",
+  "generated_at": "2026-12-02T03:01:46+00:00",
   "locale": "en-US",
   "offers": [
     {
@@ -31,7 +31,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "eaf9c005c8ce4c9fd93a273b841dae8240bd7064e0445d70ac88f0d230352317",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "last_attempt_at": "2026-12-02T03:01:46+00:00"
     },
     {
       "id": "digitalocean-agent-droplets-trial",
@@ -51,7 +51,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Agent Droplets Free Trial Pro Team Monthly price $5 Credit",
       "terms_evidence": [
@@ -59,14 +59,14 @@
         "Available to new DigitalOcean customers only."
       ],
       "checkout_tested": false,
-      "source_sha256": "89f7be3495b6850c1943caf556ae7e52558126c65b3ffb0bcb9c54dfc1688761"
+      "source_sha256": "5d91e790631d6a2b38c113ad533539b00905376f2f266857d1576eabef3ec1fd"
     },
     {
       "id": "dreamhost-growth",
       "provider": "dreamhost",
       "title": "DreamHost Web Hosting Growth",
       "category": "Web hosting",
-      "status": "unavailable",
+      "status": "observed",
       "source_url": "https://www.dreamhost.com/promo/",
       "offer_url": "https://www.dreamhost.com/promo/",
       "price_text": "$3.49 /mo",
@@ -79,22 +79,21 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-22T14:42:40+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
-      "evidence": "Web Hosting Growth Level up with more room to grow. On Sale First 4 years at $3.49 /mo SAVE 75% Sign Up Now Auto-renews at $8.99 /mo after 4 years.",
+      "evidence": "Web Hosting Growth Level up with more room to grow. On Sale First 4 years at $3.49 /mo SAVE 75% View more info Sign Up Now Auto-renews at $8.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "1dfe3d34698eff3b6011aff7a373d9f70d1afaed132d9364167bd85a8e3ee670",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "source_sha256": "ab40cd9265a717b3d0a913627b10c0336ebf870b831bc33a9f99adebc1494446"
     },
     {
       "id": "dreamhost-launch",
       "provider": "dreamhost",
       "title": "DreamHost Web Hosting Launch",
       "category": "Web hosting",
-      "status": "unavailable",
+      "status": "observed",
       "source_url": "https://www.dreamhost.com/promo/",
       "offer_url": "https://www.dreamhost.com/promo/",
       "price_text": "$1.99 /mo",
@@ -107,22 +106,21 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-22T14:42:40+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
-      "evidence": "Web Hosting Launch Simple, reliable hosting to launch. On Sale First 4 years at $1.99 /mo SAVE 83% Sign Up Now Auto-renews at $7.99 /mo after 4 years.",
+      "evidence": "Web Hosting Launch Simple, reliable hosting to launch. On Sale First 4 years at $1.99 /mo SAVE 83% View more info Sign Up Now Auto-renews at $7.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "1dfe3d34698eff3b6011aff7a373d9f70d1afaed132d9364167bd85a8e3ee670",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "source_sha256": "ab40cd9265a717b3d0a913627b10c0336ebf870b831bc33a9f99adebc1494446"
     },
     {
       "id": "dreamhost-scale",
       "provider": "dreamhost",
       "title": "DreamHost Web Hosting Scale",
       "category": "Web hosting",
-      "status": "unavailable",
+      "status": "observed",
       "source_url": "https://www.dreamhost.com/promo/",
       "offer_url": "https://www.dreamhost.com/promo/",
       "price_text": "$7.99 /mo",
@@ -135,15 +133,14 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-22T14:42:40+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
-      "evidence": "Web Hosting Scale Built for traffic and bigger projects. On Sale First 4 years at $7.99 /mo SAVE 71% Sign Up Now Auto-renews at $19.99 /mo after 4 years.",
+      "evidence": "Web Hosting Scale Built for traffic and bigger projects. On Sale First 4 years at $7.99 /mo SAVE 71% View more info Sign Up Now Auto-renews at $19.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "1dfe3d34698eff3b6011aff7a373d9f70d1afaed132d9364167bd85a8e3ee670",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "source_sha256": "ab40cd9265a717b3d0a913627b10c0336ebf870b831bc33a9f99adebc1494446"
     },
     {
       "id": "hostinger-cloud-startup",
@@ -172,7 +169,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "last_attempt_at": "2026-12-02T03:01:46+00:00"
     },
     {
       "id": "hostinger-premium",
@@ -201,7 +198,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "last_attempt_at": "2026-12-02T03:01:46+00:00"
     },
     {
       "id": "hostinger-unlimited",
@@ -230,7 +227,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-11-30T19:29:00+00:00"
+      "last_attempt_at": "2026-12-02T03:01:46+00:00"
     },
     {
       "id": "kinsta-wordpress-trial",
@@ -250,7 +247,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "First month free: If you’re new to Kinsta, you can sign up for our Single 35k visits, Single 20GB bandwidth, WP 2, or Launch plan and get the first 30 days free , on either monthly or annual billing.",
       "terms_evidence": [
@@ -278,7 +275,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Vultr offers free credits for up to 30 days for you to try our services.",
       "terms_evidence": [
@@ -286,13 +283,13 @@
         "Ensure to deprovision the resources before your credits expire or end to avoid getting billed extra."
       ],
       "checkout_tested": false,
-      "source_sha256": "21747a33c96a511529d86ef75574fb02b8c0df359685daf1186d8bcd4e68dc73"
+      "source_sha256": "3e852c5d8e2d01af38dd962bb64527ff7e0015dcb321a14637fa445580213ea5"
     }
   ],
   "sources": [
     {
       "id": "digitalocean",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -312,7 +309,7 @@
     },
     {
       "id": "cloudways",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -338,7 +335,7 @@
     },
     {
       "id": "a2-hosting",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -358,9 +355,9 @@
     },
     {
       "id": "dreamhost",
-      "checked_at": "2026-11-30T19:29:00+00:00",
-      "offers": 0,
-      "status": "no_extractable_offer",
+      "checked_at": "2026-12-02T03:01:46+00:00",
+      "offers": 3,
+      "status": "ok",
       "sitemaps": [
         "https://www.dreamhost.com/blog/sitemap_index.xml",
         "https://www.dreamhost.com/sitemap.xml"
@@ -369,13 +366,13 @@
       "candidates": [
         "https://www.dreamhost.com/cart/?serviceType=1871&promo=VPSNEW&leadSource=%2F",
         "https://www.dreamhost.com/cart/?serviceType=3618&promo=DP-BF2025&leadSource=%2F",
-        "https://www.dreamhost.com/cart/?serviceType=3638&promo=WH-HOL2026&leadSource=%2F",
-        "https://www.dreamhost.com/cart/?serviceType=3640&promo=WH-HOL2026&leadSource=%2F",
+        "https://www.dreamhost.com/cart/?serviceType=3638&promo=WH-BF2025&leadSource=%2F",
+        "https://www.dreamhost.com/cart/?serviceType=3640&promo=WH-BF2025&leadSource=%2F",
         "https://www.dreamhost.com/domains/pricing/",
         "https://www.dreamhost.com/pricing/"
       ],
       "errors": [],
-      "js_mode": "unknown_or_markup_changed",
+      "js_mode": "not_required_for_extracted_fields",
       "home_url": "https://www.dreamhost.com/",
       "home_status": 200,
       "source_url": "https://www.dreamhost.com/promo/",
@@ -383,7 +380,7 @@
     },
     {
       "id": "vultr",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -411,7 +408,7 @@
     },
     {
       "id": "godaddy",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -424,7 +421,7 @@
     },
     {
       "id": "hostinger",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -536,23 +533,24 @@
     },
     {
       "id": "siteground",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
-      "status": "unavailable",
-      "sitemaps": [
-        "https://www.siteground.com/sitemap_index.xml"
-      ],
+      "status": "no_extractable_offer",
+      "sitemaps": [],
       "feeds": [],
-      "candidates": [],
-      "errors": [
-        "home: ValueError: Redirect outside official allowlist",
-        "offer: ValueError: Redirect outside official allowlist"
+      "candidates": [
+        "https://www.siteground.com/web-hosting.htm#view"
       ],
-      "js_mode": "unknown"
+      "errors": [],
+      "js_mode": "unknown_or_markup_changed",
+      "home_url": "https://www.siteground.com/",
+      "home_status": 200,
+      "source_url": "https://www.siteground.com/web-hosting.htm",
+      "http_status": 200
     },
     {
       "id": "bluehost",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -565,7 +563,7 @@
     },
     {
       "id": "hostgator",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -578,7 +576,7 @@
     },
     {
       "id": "kinsta",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -606,7 +604,7 @@
     },
     {
       "id": "ovhcloud",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -614,8 +612,10 @@
       ],
       "feeds": [],
       "candidates": [
+        "https://us.ovhcloud.com/bare-metal/prices/",
         "https://us.ovhcloud.com/deals/",
-        "https://us.ovhcloud.com/public-cloud/prices/"
+        "https://us.ovhcloud.com/public-cloud/prices/",
+        "https://us.ovhcloud.com/vps/os/vps-windows/"
       ],
       "errors": [],
       "js_mode": "unknown_or_markup_changed",
@@ -626,7 +626,7 @@
     },
     {
       "id": "contabo",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "unavailable",
       "sitemaps": [
@@ -644,7 +644,7 @@
     },
     {
       "id": "liquid-web",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -664,7 +664,7 @@
     },
     {
       "id": "hetzner",
-      "checked_at": "2026-11-30T19:29:00+00:00",
+      "checked_at": "2026-12-02T03:01:46+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
