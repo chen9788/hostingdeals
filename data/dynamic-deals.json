@@ -4,26 +4,26 @@
   "requested_locale": "en-US",
   "sources": {
     "hostinger": {
-      "checked_at": "2026-12-05T15:57:06+00:00",
+      "checked_at": "2026-12-06T15:58:25+00:00",
       "source_url": "https://www.hostinger.com/coupons",
       "status": "officially_observed",
       "robots": "permitted",
       "final_url": "https://www.hostinger.com/coupons",
       "http_status": 200,
-      "text_sha256": "f3b300c99d84c802574f24efb2751862de1f45f29bf2a7d24ba28ee13f4050fa",
+      "text_sha256": "1b16f3d32d253e1ba673a33891d8069eb1a586f2652b3aef3a9d6e59ce5bb539",
       "candidates_detected": 3,
       "primary_matched": 3,
       "suspected_copy_change": false,
       "offers": 3
     },
     "godaddy": {
-      "checked_at": "2026-12-05T15:57:13+00:00",
+      "checked_at": "2026-12-06T15:58:30+00:00",
       "source_url": "https://www.godaddy.com/promos/coupon-promo-codes",
       "status": "not verified — official source returned HTTP 403",
       "robots": "permitted",
       "final_url": "https://www.godaddy.com/",
       "http_status": 403,
-      "text_sha256": "197594ebdf9f30ed054f0fa05a9e96bf7a208589fcdd299586866f836f7bebf5",
+      "text_sha256": "610c832bde480eb3a8c8a0a9b414fca004b7d7bf384cbdf8241a5e79d24ab5c9",
       "offers": 0
     }
   },
@@ -37,7 +37,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-05T15:57:06+00:00",
+      "checked_at": "2026-12-06T15:58:25+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "85% off / Premium / 'COUPONSPAGE' coupon applied / Today you pay $90.72 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime."
@@ -51,7 +51,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-05T15:57:06+00:00",
+      "checked_at": "2026-12-06T15:58:25+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "86% off / Unlimited / 'COUPONSPAGE' coupon applied / Today you pay $127.20 for 48 months. Renews at $16.99/mo for 48 months. Cancel anytime."
@@ -65,7 +65,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-05T15:57:06+00:00",
+      "checked_at": "2026-12-06T15:58:25+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "73% off / Cloud Startup / 'COUPONSPAGE' coupon applied / Today you pay $364.32 for 48 months. Renews at $25.99/mo for 12 months. Cancel anytime."
