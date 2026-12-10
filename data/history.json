@@ -474,5 +474,33 @@
       "valid_until": null
     },
     "source_url": "https://www.dreamhost.com/promo/"
+  },
+  {
+    "observed_at": "2026-12-10T23:06:14+00:00",
+    "offer_id": "vultr-trial-credit",
+    "title": "Vultr introductory cloud credits",
+    "before": {
+      "status": "observed",
+      "price_text": null,
+      "renewal_text": null,
+      "discount_text": null,
+      "benefit_text": "free credits for up to 30 days",
+      "term_text": "30 days",
+      "code": null,
+      "valid_from": null,
+      "valid_until": null
+    },
+    "after": {
+      "status": "unavailable",
+      "price_text": null,
+      "renewal_text": null,
+      "discount_text": null,
+      "benefit_text": "free credits for up to 30 days",
+      "term_text": "30 days",
+      "code": null,
+      "valid_from": null,
+      "valid_until": null
+    },
+    "source_url": "https://docs.vultr.com/platform/create-an-account"
   }
 ]
