@@ -4,26 +4,26 @@
   "requested_locale": "en-US",
   "sources": {
     "hostinger": {
-      "checked_at": "2026-12-12T22:45:26+00:00",
+      "checked_at": "2026-12-13T22:19:32+00:00",
       "source_url": "https://www.hostinger.com/coupons",
       "status": "officially_observed",
       "robots": "permitted",
       "final_url": "https://www.hostinger.com/coupons",
       "http_status": 200,
-      "text_sha256": "4fdd219482853f5fe4b8c3b5eaa5b74f27dc4567a1c94031af55801b28548c16",
+      "text_sha256": "086b6a1c3c6fee6822cb9ed8e795c75e22c6a9b77df64f05029c3828891e9497",
       "candidates_detected": 2,
       "primary_matched": 2,
       "suspected_copy_change": false,
       "offers": 2
     },
     "godaddy": {
-      "checked_at": "2026-12-12T22:45:32+00:00",
+      "checked_at": "2026-12-13T22:19:38+00:00",
       "source_url": "https://www.godaddy.com/promos/coupon-promo-codes",
-      "status": "not verified — no matching official code captured",
+      "status": "not verified — official source returned HTTP 403",
       "robots": "permitted",
       "final_url": "https://www.godaddy.com/",
-      "http_status": 200,
-      "text_sha256": "330d91154824b4840cba1e6b2acdf39b496f29ad901130bd90448b5457e32487",
+      "http_status": 403,
+      "text_sha256": "469760f40926898d1c94eff66c525cce5ec4fcba03ca7136efe80abf45adea00",
       "offers": 0
     }
   },
@@ -37,7 +37,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-12T22:45:26+00:00",
+      "checked_at": "2026-12-13T22:19:32+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "85% off / Premium / 'COUPONSPAGE' coupon applied / Today you pay $90.72 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime."
@@ -51,7 +51,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-12T22:45:26+00:00",
+      "checked_at": "2026-12-13T22:19:32+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "86% off / Unlimited / 'COUPONSPAGE' coupon applied / Today you pay $127.20 for 48 months. Renews at $16.99/mo for 12 months. Cancel anytime."
