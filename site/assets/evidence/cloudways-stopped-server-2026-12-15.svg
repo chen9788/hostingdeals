@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="448" viewBox="0 0 720 448" role="img" aria-labelledby="title desc">
+<title id="title">Cloudways Flexible charges after stopping a server</title>
+<desc id="desc">Check the provider, then check paid add-ons separately.</desc>
+<rect width="720" height="448" rx="24" fill="#102740"/>
+<g font-family="Arial, sans-serif">
+<g transform="translate(34 29)" fill="none" stroke="#67e7d1" stroke-width="4"><circle cx="19" cy="19" r="17"/><path d="M14 10v18m10-18v18"/></g>
+<text x="90" y="59" font-weight="bold" font-size="34" fill="#fff">What can still cost money?</text>
+<rect x="24" y="96" width="672" height="118" rx="15" fill="#e3f0ff"/>
+<rect x="24" y="228" width="672" height="118" rx="15" fill="#ccf6ed"/>
+<g fill="none" stroke="#126564" stroke-width="4" stroke-linecap="round">
+<rect x="49" y="132" width="44" height="19" rx="4"/><rect x="49" y="159" width="44" height="19" rx="4"/><path d="M58 141h4m-4 27h4"/>
+<ellipse cx="71" cy="269" rx="22" ry="9"/><path d="M49 269v36c0 12 44 12 44 0v-36M49 287c0 12 44 12 44 0"/>
+</g>
+<g fill="#102740" font-size="30" font-weight="bold"><text x="119" y="144">DigitalOcean · Linode · Vultr</text><text x="119" y="276">AWS · Google Cloud</text></g>
+<g fill="#21465d" font-size="27"><text x="119" y="184">CPU, memory, disk and IP address</text><text x="119" y="316">Mainly storage and IP address</text></g>
+<text x="36" y="408" fill="#8fe6d6" font-size="27" font-weight="bold">Check enabled paid add-ons separately.</text>
+</g></svg>
