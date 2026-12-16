@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="434" viewBox="0 0 720 434" role="img" aria-labelledby="title desc">
+<title id="title">HostGator shared hosting, year one</title>
+<desc id="desc">Registration is included for one eligible domain across all three plans. Only Business includes one year of privacy where available.</desc>
+<rect width="720" height="434" rx="22" fill="#13263e"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="50" font-size="25" font-weight="bold" fill="#85ead7" letter-spacing="2">SHARED HOSTING  /  YEAR ONE</text>
+<g font-size="27" fill="#fff" font-weight="bold"><text x="34" y="105">Plan</text><text x="253" y="105">Registration</text><text x="521" y="105">Privacy</text></g>
+<rect x="20" y="126" width="680" height="74" rx="12" fill="#f2f6ff"/><rect x="20" y="211" width="680" height="74" rx="12" fill="#f2f6ff"/><rect x="20" y="296" width="680" height="74" rx="12" fill="#b2f3df"/>
+<g font-size="30" font-weight="bold" fill="#13263e"><text x="34" y="174">Hatchling</text><text x="34" y="259">Baby</text><text x="34" y="344">Business</text></g>
+<g font-size="27" text-anchor="middle" fill="#174965"><text x="331" y="173">Included</text><text x="331" y="258">Included</text><text x="331" y="343">Included</text><text x="570" y="173">Not included</text><text x="570" y="258">Not included</text><text x="570" y="343" font-weight="bold">Included</text></g>
+<text x="30" y="413" font-size="25" fill="#ffffff">One eligible domain. Privacy unavailable for .us</text>
+</g></svg>
