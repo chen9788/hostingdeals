@@ -4,7 +4,7 @@
   "requested_locale": "en-US",
   "sources": {
     "hostinger": {
-      "checked_at": "2026-12-17T13:48:22+00:00",
+      "checked_at": "2026-12-18T13:25:52+00:00",
       "source_url": "https://www.hostinger.com/coupons",
       "status": "officially_observed",
       "robots": "permitted",
@@ -17,13 +17,13 @@
       "offers": 2
     },
     "godaddy": {
-      "checked_at": "2026-12-17T13:48:25+00:00",
+      "checked_at": "2026-12-18T13:25:59+00:00",
       "source_url": "https://www.godaddy.com/promos/coupon-promo-codes",
       "status": "not verified — official source returned HTTP 403",
       "robots": "permitted",
       "final_url": "https://www.godaddy.com/",
       "http_status": 403,
-      "text_sha256": "18fe679f81593804fb01d0ba93d614480a59c602d7b883750a1a106fe1bb3833",
+      "text_sha256": "ed4c7057513e86a0f95c33eb130afe223421f3b53f9db64ab484bb73ce9c1424",
       "offers": 0
     }
   },
@@ -37,7 +37,7 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-17T13:48:22+00:00",
+      "checked_at": "2026-12-18T13:25:52+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "76% off / Premium / 'COUPONSPAGE' coupon applied / Today you pay $136.32 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime."
@@ -51,11 +51,11 @@
       "valid_until": null,
       "expiry_note": "not verified — no fixed deadline captured",
       "source_url": "https://www.hostinger.com/coupons",
-      "checked_at": "2026-12-17T13:48:22+00:00",
+      "checked_at": "2026-12-18T13:25:52+00:00",
       "status": "officially_observed",
       "checkout_status": "not verified",
       "evidence": "80% off / Unlimited / 'COUPONSPAGE' coupon applied / Today you pay $181.92 for 48 months. Renews at $16.99/mo for 12 months. Cancel anytime."
     }
   ],
-  "browser_version": "158.0.8127.88"
+  "browser_version": "159.0.8154.58"
 }
