@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="326" viewBox="0 0 720 326" role="img" aria-labelledby="title">
+<title id="title">A one-hour clone alongside a three-hour server</title>
+<rect width="720" height="326" rx="22" fill="#11283c"/>
+<g font-family="Arial,sans-serif" font-weight="bold">
+<text x="28" y="47" font-size="28" fill="white">One test, two servers</text>
+<path d="M190 96v150m154-150v150m154-150v150m154-150v150" stroke="#69849a" stroke-dasharray="6 5" stroke-width="2"/>
+<g fill="#cbe0ed" font-size="23" text-anchor="middle"><text x="190" y="86">9 AM</text><text x="344" y="86">10 AM</text><text x="498" y="86">11 AM</text><text x="652" y="86">Noon</text></g>
+<g font-size="25" fill="#ffffff"><text x="28" y="147">Original</text><text x="28" y="222">Test clone</text></g>
+<rect x="190" y="110" width="462" height="54" rx="10" fill="#a2dfff"/>
+<rect x="344" y="185" width="154" height="54" rx="10" fill="#89e7c5"/>
+<g font-size="25" fill="#0c2b42" text-anchor="middle"><text x="421" y="146">3 hours</text><text x="421" y="221">1 hour</text></g>
+<text x="514" y="220" font-size="21" fill="#89e7c5">Deleted at 11</text>
+<text x="28" y="294" font-size="23" fill="#edf6fc" font-weight="normal">Example usage before any coupon credit</text></g></svg>
