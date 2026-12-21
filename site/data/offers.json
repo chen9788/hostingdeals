@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T12:36:39+00:00",
+  "generated_at": "2026-12-21T15:46:00+00:00",
   "locale": "en-US",
   "offers": [
     {
@@ -31,7 +31,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "eaf9c005c8ce4c9fd93a273b841dae8240bd7064e0445d70ac88f0d230352317",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "digitalocean-agent-droplets-trial",
@@ -51,7 +51,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Agent Droplets Free Trial Pro Team Monthly price $5 Credit",
       "terms_evidence": [
@@ -59,7 +59,7 @@
         "Available to new DigitalOcean customers only."
       ],
       "checkout_tested": false,
-      "source_sha256": "ae8e033c7c66e00cf40ac8708c3bce67c1f032c53b3e49736e0d2fa42139202c"
+      "source_sha256": "ac680b1c4277da3dd1a55cd2f921507d14d07436ea24fbd60233af1f6104a35c"
     },
     {
       "id": "dreamhost-growth",
@@ -87,7 +87,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "387468269b3ffaec4441ba7f4c3fe68e7b77d148b8e22afcf997507c007ce7d2",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "dreamhost-launch",
@@ -115,7 +115,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "387468269b3ffaec4441ba7f4c3fe68e7b77d148b8e22afcf997507c007ce7d2",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "dreamhost-scale",
@@ -143,7 +143,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "387468269b3ffaec4441ba7f4c3fe68e7b77d148b8e22afcf997507c007ce7d2",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "hostinger-cloud-startup",
@@ -172,7 +172,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "hostinger-premium",
@@ -201,7 +201,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "hostinger-unlimited",
@@ -230,7 +230,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     },
     {
       "id": "kinsta-wordpress-trial",
@@ -250,7 +250,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "First month free: If you’re new to Kinsta, you can sign up for our Single 35k visits, Single 20GB bandwidth, WP 2, or Launch plan and get the first 30 days free , on either monthly or annual billing.",
       "terms_evidence": [
@@ -287,13 +287,13 @@
       ],
       "checkout_tested": false,
       "source_sha256": "1ff8cd663c70bf18195789e71b526515523a21e258523d50bbc98529c91f6558",
-      "last_attempt_at": "2026-12-20T12:36:39+00:00"
+      "last_attempt_at": "2026-12-21T15:46:00+00:00"
     }
   ],
   "sources": [
     {
       "id": "digitalocean",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -313,7 +313,7 @@
     },
     {
       "id": "cloudways",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -337,7 +337,7 @@
     },
     {
       "id": "a2-hosting",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -356,7 +356,7 @@
     },
     {
       "id": "dreamhost",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -382,7 +382,7 @@
     },
     {
       "id": "vultr",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -410,16 +410,19 @@
     },
     {
       "id": "godaddy",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "unavailable",
       "sitemaps": [
-        "https://www.godaddy.com/en-au/help/sitemaps/sitemap-index.xml",
-        "https://www.godaddy.com/en-au/sitemap.xml",
-        "https://www.godaddy.com/resources/au/article-index.xml",
-        "https://www.godaddy.com/resources/au/sitemap_index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-au.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-en-us.xml",
+        "https://www.godaddy.com/en/help/sitemaps/sitemap-index.xml",
+        "https://www.godaddy.com/en/sitemap.xml",
+        "https://www.godaddy.com/resources/ae/article_type-sitemap.xml",
+        "https://www.godaddy.com/resources/ae/sitemap_index.xml",
+        "https://www.godaddy.com/resources/asia/sitemap_index.xml",
+        "https://www.godaddy.com/resources/hreflang-sitemap-asia.xml",
+        "https://www.godaddy.com/resources/hreflang-sitemap-en-ae.xml",
+        "https://www.godaddy.com/resources/hreflang-sitemap-gb.xml",
+        "https://www.godaddy.com/resources/uk/sitemap_index.xml",
         "https://www.godaddy.com/sitemap.xml"
       ],
       "feeds": [],
@@ -432,7 +435,7 @@
     },
     {
       "id": "hostinger",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -527,25 +530,24 @@
       ],
       "feeds": [],
       "candidates": [
-        "https://www.hostinger.com/#pricing",
-        "https://www.hostinger.com/cart?product=hosting%3Acloud_economy%3A48&page=homepage&position=2&pricing_table=shared_and_cloud_grouped_short",
-        "https://www.hostinger.com/cart?product=hosting%3Ahostinger_premium%3A48&page=homepage&position=0&pricing_table=shared_and_cloud_grouped_short",
-        "https://www.hostinger.com/cart?product=hosting%3Aunlimited%3A48&page=homepage&position=1&pricing_table=shared_and_cloud_grouped_short",
-        "https://www.hostinger.com/pricing",
-        "https://www.hostinger.com/pricing?plan=shared_and_cloud_grouped_short#compare-table"
+        "https://www.hostinger.com/1#pricing",
+        "https://www.hostinger.com/cart?product=hosting%3Asmb-grow%3A48&page=homepage&position=1&pricing_table=smb_plans",
+        "https://www.hostinger.com/cart?product=hosting%3Asmb-launch%3A48&page=homepage&position=0&pricing_table=smb_plans",
+        "https://www.hostinger.com/cart?product=hosting%3Asmb-scale%3A48&page=homepage&position=2&pricing_table=smb_plans",
+        "https://www.hostinger.com/pricing"
       ],
       "errors": [
         "discovery: HTTPError: HTTP Error 403: Forbidden"
       ],
       "js_mode": "unknown_or_markup_changed",
-      "home_url": "https://www.hostinger.com/",
+      "home_url": "https://www.hostinger.com/1",
       "home_status": 200,
       "source_url": "https://www.hostinger.com/pricing",
       "http_status": 200
     },
     {
       "id": "siteground",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -555,14 +557,14 @@
       "candidates": [],
       "errors": [],
       "js_mode": "unknown_or_markup_changed",
-      "home_url": "https://au.siteground.com/",
+      "home_url": "https://www.siteground.com/",
       "home_status": 200,
-      "source_url": "https://au.siteground.com/web-hosting.htm",
+      "source_url": "https://www.siteground.com/web-hosting.htm",
       "http_status": 200
     },
     {
       "id": "bluehost",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -575,7 +577,7 @@
     },
     {
       "id": "hostgator",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -588,7 +590,7 @@
     },
     {
       "id": "kinsta",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -616,7 +618,7 @@
     },
     {
       "id": "ovhcloud",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -636,7 +638,7 @@
     },
     {
       "id": "contabo",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "unavailable",
       "sitemaps": [
@@ -654,7 +656,7 @@
     },
     {
       "id": "liquid-web",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -674,7 +676,7 @@
     },
     {
       "id": "hetzner",
-      "checked_at": "2026-12-20T12:36:39+00:00",
+      "checked_at": "2026-12-21T15:46:00+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
