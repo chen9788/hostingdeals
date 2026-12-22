@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T15:46:00+00:00",
-  "observed_offers": 2,
+  "generated_at": "2026-12-22T14:20:30+00:00",
+  "observed_offers": 5,
   "provider_status": {
     "digitalocean": "ok",
     "cloudways": "no_extractable_offer",
     "a2-hosting": "no_extractable_offer",
-    "dreamhost": "no_extractable_offer",
+    "dreamhost": "ok",
     "vultr": "no_extractable_offer",
     "namecheap": "not_checked_paused_by_owner",
     "godaddy": "unavailable",
