@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="title desc">
+<title id="title">Two saved Vultr snapshots</title><desc id="desc">Monthly example at five cents per compressed GB. The older image costs forty cents and the newer one costs sixty cents before any credit.</desc>
+<rect width="720" height="360" rx="24" fill="#112b39"/>
+<g font-family="Arial,sans-serif" fill="#fff">
+<text x="36" y="52" font-size="30" font-weight="700">One full month</text><text x="684" text-anchor="end" y="51" font-size="24" fill="#c9dce2">Before credits</text>
+<rect x="36" y="90" width="255" height="83" rx="12" fill="#85e4cd"/><rect x="297" y="90" width="387" height="83" rx="12" fill="#ffd18b"/>
+<g font-weight="700" font-size="27" text-anchor="middle" fill="#112b39"><text x="163" y="141">Older · 8 GB</text><text x="490" y="141">Newer · 12 GB</text></g>
+<g font-weight="700" font-size="32" text-anchor="middle"><text x="163" y="218" fill="#85e4cd">$0.40</text><text x="490" y="218" fill="#ffd18b">$0.60</text><text x="294" y="218">+</text></g>
+<path d="M36 255H684" stroke="#668493"/>
+<text x="36" y="316" font-size="27">20 GB × $0.05 per GB</text><text x="684" text-anchor="end" y="316" font-size="39" font-weight="700">$1.00</text></g></svg>
