@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" aria-labelledby="title desc">
+<title id="title">Can I claim another free name?</title>
+<desc id="desc">Check for cancellation after a failed review. A pending decision or a typo alone does not qualify.</desc>
+<rect width="720" height="390" rx="23" fill="#102735"/>
+<g font-family="Arial,sans-serif" fill="#f7fcff">
+<text x="34" y="54" font-weight="700" font-size="31">Can I claim another free name?</text>
+<path d="M35 78H685M35 176H685M35 280H685" stroke="#4a6574"/>
+<g fill="#ffd28b"><circle cx="61" cy="127" r="21"/><path d="M61 114V127L70 134" fill="none" stroke="#102735" stroke-linecap="round" stroke-width="4"/></g>
+<circle cx="61" cy="228" r="21" fill="#84e4ca"/><path d="M50 227L58 235L73 218" stroke="#102735" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" fill="none"/>
+<circle cx="61" cy="332" r="21" fill="#c4d5e1"/><path d="M51 332H71" stroke="#102735" stroke-linecap="round" stroke-width="4"/>
+<g font-size="26" font-weight="700"><text x="104" y="119">Review pending</text><text x="104" y="220">Canceled after a failed review</text><text x="104" y="324">Typo in a claimed name</text></g>
+<g font-size="24"><text x="104" y="152" fill="#ffd28b">Wait for the decision.</text><text x="104" y="254" fill="#84e4ca">Choose another eligible free domain.</text><text x="104" y="357" fill="#c4d5e1">A typo alone doesn’t qualify.</text></g></g></svg>
