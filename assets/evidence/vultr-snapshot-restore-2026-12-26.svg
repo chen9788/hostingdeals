@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+<title id="title">Which disk can take the snapshot?</title><desc id="desc">An 80 GB source needs a destination of at least 80 GB even when the compressed file is just 12 GB.</desc>
+<rect width="720" height="380" rx="23" fill="#102735"/>
+<g font-family="Arial,sans-serif" fill="#f7fcff">
+<text x="34" y="52" font-weight="700" font-size="30">Original disk</text><text x="684" y="52" text-anchor="end" font-weight="700" font-size="30">80 GB</text>
+<rect x="36" y="78" width="648" height="24" rx="9" fill="#c8d8ed"/>
+<g font-size="26" font-weight="700"><text x="36" y="156">40 GB target</text><text x="684" y="156" text-anchor="end" fill="#ffca81">40 GB short</text></g>
+<rect x="36" y="179" width="648" height="24" rx="9" fill="#354d60"/>
+<rect x="36" y="179" width="324" height="24" rx="9" fill="#ffca81"/>
+<g font-size="26" font-weight="700"><text x="36" y="259">80 GB target</text><text x="684" y="259" text-anchor="end" fill="#82e9d0">Meets minimum</text></g>
+<rect x="36" y="282" width="648" height="24" rx="9" fill="#82e9d0"/>
+<text x="36" y="352" font-size="24" fill="#c8d8ed">Example with a 12 GB compressed snapshot</text></g></svg>
