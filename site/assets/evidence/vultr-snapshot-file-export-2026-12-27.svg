@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="t d">
+<title id="t">Recover just the old logo</title><desc id="d">Read the snapshot through a temporary instance and transfer the logo over SFTP to your computer.</desc>
+<rect width="720" height="392" rx="24" fill="#10253E"/>
+<g font-family="Arial,sans-serif" fill="white">
+<text x="36" y="52" font-size="32" font-weight="700">One file from a Vultr snapshot</text>
+<path d="M76 122V320" stroke="#76CECA" stroke-width="4" stroke-dasharray="8 7"/>
+<g fill="#17435A" stroke="#72D9CA" stroke-width="2"><circle cx="76" cy="118" r="37"/><circle cx="76" cy="218" r="37"/><circle cx="76" cy="318" r="37"/></g>
+<g stroke="#98F5DF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse cx="76" cy="105" rx="17" ry="6"/><path d="M59 105v25c0 9 34 9 34 0v-25M59 117c0 9 34 9 34 0"/>
+<rect x="57" y="202" width="38" height="13" rx="3"/><rect x="57" y="221" width="38" height="13" rx="3"/><path d="M64 209h2m-2 19h2"/>
+<rect x="56" y="302" width="40" height="27" rx="3"/><path d="M51 335h50M63 322l8-9 7 6 5-4 6 7"/><circle cx="84" cy="309" r="1.5"/></g>
+<g font-size="29" font-weight="700"><text x="140" y="111">Yesterday’s snapshot</text><text x="140" y="211">Temporary instance</text><text x="140" y="311">Your computer</text></g>
+<g fill="#C5E3F1" font-size="25"><text x="140" y="145">Contains the previous logo.png</text><text x="140" y="245">Mount the snapshot to access its files.</text><text x="140" y="345">Copy logo.png via SFTP and check it.</text></g>
+</g></svg>
