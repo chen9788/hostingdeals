@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 358" width="720" height="358" role="img" aria-labelledby="title desc">
+<title id="title">Cloudways Flexible backup charges</title><desc id="desc">At 15 GB and 16 GB, the cost before rounding falls on opposite sides of fifty cents.</desc>
+<rect width="720" height="358" rx="22" fill="#10253e"/>
+<g font-family="Arial,sans-serif">
+<text x="34" y="50" font-size="31" fill="#fff" font-weight="700">Flexible backup storage</text>
+<g fill="#c5e3f1" font-size="24"><text x="36" y="104">Usage</text><text x="226" y="104">At $0.033 / GB</text><text x="506" y="104">Rounded up</text></g>
+<rect x="23" y="121" width="674" height="77" rx="13" fill="#203e5a"/><rect x="23" y="209" width="674" height="77" rx="13" fill="#154b51"/>
+<g stroke="#95e8d5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M412 159h48m-13-13 13 13-13 13M412 247h48m-13-13 13 13-13 13"/></g>
+<g fill="white" font-size="34" font-weight="700"><text x="39" y="171">15 GB</text><text x="39" y="259">16 GB</text><text x="228" y="171">$0.495</text><text x="228" y="259">$0.528</text><g fill="#a2f8e4"><text x="509" y="171">$0.50</text><text x="509" y="259">$1.00</text></g></g>
+<text x="34" y="331" font-size="24" fill="#c5e3f1">Example charges before any coupon credit</text></g></svg>
