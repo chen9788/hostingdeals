@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" width="720" height="364" role="img" aria-labelledby="title desc">
+<title id="title">One server across two Cloudways accounts</title><desc id="desc">A timeline shows ten days for the sender followed by twenty days for the recipient.</desc>
+<rect width="720" height="364" rx="22" fill="#10253e"/>
+<g font-family="Arial,sans-serif">
+<text x="36" y="52" font-size="32" fill="#fff" font-weight="700">One server, two invoices</text>
+<text x="36" y="94" fill="#bfd9eb" font-size="25">Example for a 30-day month</text>
+<path d="M252 124v161" stroke="#fff" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="271" y="141" font-size="24" fill="#fff">Transfer</text>
+<rect x="36" y="160" width="212" height="80" rx="9" fill="#ffb767"/><rect x="256" y="160" width="428" height="80" rx="9" fill="#89ead2"/>
+<g font-weight="700" font-size="29" text-anchor="middle" fill="#10253e">
+<text x="142" y="210">Agency</text><text x="470" y="210">Client</text></g>
+<g text-anchor="middle" font-size="26" fill="white">
+<text x="142" y="282">Days 1–10</text><text x="470" y="282">Days 11–30</text>
+<text x="142" y="326" fill="#ffbf79" font-weight="bold">10 days</text><text x="470" y="326" fill="#89ead2" font-weight="bold">20 days</text></g></g></svg>
