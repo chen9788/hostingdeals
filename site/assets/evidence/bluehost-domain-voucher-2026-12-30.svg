@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 354" width="720" height="354" role="img" aria-labelledby="title desc">
+<title id="title">Bluehost domain voucher timeline</title><desc id="desc">In this example the customer opens the email thirty days after buying hosting. Sixty days remain.</desc>
+<rect width="720" height="354" rx="22" fill="#10253e"/>
+<g font-family="Arial,sans-serif">
+<text x="36" y="55" font-size="32" fill="#fff" font-weight="700">90 days to claim your domain</text>
+<text x="36" y="99" fill="#c5e3f1" font-size="25">Example starting on the hosting purchase date</text>
+<path d="M252 133v132" stroke="#fff" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="270" y="149" font-size="25" fill="#fff">You open the email</text>
+<rect x="36" y="170" width="212" height="75" rx="10" fill="#ffbc75"/><rect x="256" y="170" width="428" height="75" rx="10" fill="#89ead2"/>
+<g font-weight="700" font-size="27" text-anchor="middle" fill="#10253e">
+<text x="142" y="217">30 days used</text><text x="470" y="217">60 days left</text></g>
+<g font-size="25" fill="white"><path d="M37 264v13m646-13v13M37 270h646" stroke="#a1bbd6" stroke-width="2"/>
+<text x="36" y="317">Purchase</text><text x="684" y="317" text-anchor="end">Redemption deadline</text></g></g></svg>
