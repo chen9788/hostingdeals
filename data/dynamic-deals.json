@@ -4,7 +4,7 @@
   "requested_locale": "en-US",
   "sources": {
     "hostinger": {
-      "checked_at": "2026-12-29T15:28:13+00:00",
+      "checked_at": "2026-12-30T14:43:39+00:00",
       "source_url": "https://www.hostinger.com/coupons",
       "status": "not verified — no matching official code captured",
       "robots": "permitted",
@@ -17,13 +17,13 @@
       "offers": 0
     },
     "godaddy": {
-      "checked_at": "2026-12-29T15:28:18+00:00",
+      "checked_at": "2026-12-30T14:43:44+00:00",
       "source_url": "https://www.godaddy.com/promos/coupon-promo-codes",
       "status": "not verified — official source returned HTTP 403",
       "robots": "permitted",
       "final_url": "https://www.godaddy.com/",
       "http_status": 403,
-      "text_sha256": "2756d3d1f1e2d8bcf01b659171af4cec76a932dc22f98c8be6cae8a5ad95b7ba",
+      "text_sha256": "ec24e9e31cbce6a95570ca427de284fbccd8d0f7fd274e86205fc94e18ff34ec",
       "offers": 0
     }
   },
