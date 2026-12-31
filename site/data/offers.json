@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:31:17+00:00",
+  "generated_at": "2026-12-31T14:43:20+00:00",
   "locale": "en-US",
   "offers": [
     {
@@ -31,7 +31,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "eaf9c005c8ce4c9fd93a273b841dae8240bd7064e0445d70ac88f0d230352317",
-      "last_attempt_at": "2026-12-30T14:31:17+00:00"
+      "last_attempt_at": "2026-12-31T14:43:20+00:00"
     },
     {
       "id": "digitalocean-agent-droplets-trial",
@@ -51,7 +51,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Agent Droplets Free Trial Pro Team Monthly price $5 Credit",
       "terms_evidence": [
@@ -59,7 +59,7 @@
         "Available to new DigitalOcean customers only."
       ],
       "checkout_tested": false,
-      "source_sha256": "6b659845d0b65914c8209b19041ed85a855d6e46004fbf4358105615903d8602"
+      "source_sha256": "1f30182cc930cc80e9a2d9086d20105dd79fae2c9eb269ede1c6a48376cbc7ad"
     },
     {
       "id": "dreamhost-growth",
@@ -79,14 +79,14 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Web Hosting Growth Level up with more room to grow. On Sale First 4 years at $3.49 /mo SAVE 75% View more info Sign Up Now Auto-renews at $8.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "f320a484b6e1191a3b1f0e5d74d1041051b93e1527b9ddf95d0abba1ed92fdca"
+      "source_sha256": "83c2c9e6464fd2cd33c5cde7461f0ca7c26f0545a249a6261af70912b16699bd"
     },
     {
       "id": "dreamhost-launch",
@@ -106,14 +106,14 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Web Hosting Launch Simple, reliable hosting to launch. On Sale First 4 years at $1.99 /mo SAVE 83% View more info Sign Up Now Auto-renews at $7.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "f320a484b6e1191a3b1f0e5d74d1041051b93e1527b9ddf95d0abba1ed92fdca"
+      "source_sha256": "83c2c9e6464fd2cd33c5cde7461f0ca7c26f0545a249a6261af70912b16699bd"
     },
     {
       "id": "dreamhost-scale",
@@ -133,14 +133,14 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "Web Hosting Scale Built for traffic and bigger projects. On Sale First 4 years at $7.99 /mo SAVE 71% View more info Sign Up Now Auto-renews at $19.99 /mo after 4 years.",
       "terms_evidence": [
         "The full term plus taxes are charged at checkout."
       ],
       "checkout_tested": false,
-      "source_sha256": "f320a484b6e1191a3b1f0e5d74d1041051b93e1527b9ddf95d0abba1ed92fdca"
+      "source_sha256": "83c2c9e6464fd2cd33c5cde7461f0ca7c26f0545a249a6261af70912b16699bd"
     },
     {
       "id": "hostinger-cloud-startup",
@@ -169,7 +169,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-30T14:31:17+00:00"
+      "last_attempt_at": "2026-12-31T14:43:20+00:00"
     },
     {
       "id": "hostinger-premium",
@@ -198,7 +198,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-30T14:31:17+00:00"
+      "last_attempt_at": "2026-12-31T14:43:20+00:00"
     },
     {
       "id": "hostinger-unlimited",
@@ -227,7 +227,7 @@
       ],
       "checkout_tested": false,
       "source_sha256": "6096269b80ffbac00428b529da506b0b31b50e8f62ee3730dc87d831f58cd527",
-      "last_attempt_at": "2026-12-30T14:31:17+00:00"
+      "last_attempt_at": "2026-12-31T14:43:20+00:00"
     },
     {
       "id": "kinsta-wordpress-trial",
@@ -247,7 +247,7 @@
       "valid_from": null,
       "valid_until": null,
       "currency": null,
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "first_seen_at": "2026-10-11T15:51:51+00:00",
       "evidence": "First month free: If you’re new to Kinsta, you can sign up for our Single 35k visits, Single 20GB bandwidth, WP 2, or Launch plan and get the first 30 days free , on either monthly or annual billing.",
       "terms_evidence": [
@@ -284,13 +284,13 @@
       ],
       "checkout_tested": false,
       "source_sha256": "1ff8cd663c70bf18195789e71b526515523a21e258523d50bbc98529c91f6558",
-      "last_attempt_at": "2026-12-30T14:31:17+00:00"
+      "last_attempt_at": "2026-12-31T14:43:20+00:00"
     }
   ],
   "sources": [
     {
       "id": "digitalocean",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -310,7 +310,7 @@
     },
     {
       "id": "cloudways",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -334,7 +334,7 @@
     },
     {
       "id": "a2-hosting",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -353,7 +353,7 @@
     },
     {
       "id": "dreamhost",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 3,
       "status": "ok",
       "sitemaps": [
@@ -378,7 +378,7 @@
     },
     {
       "id": "vultr",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -406,7 +406,7 @@
     },
     {
       "id": "godaddy",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "unavailable",
       "sitemaps": [
@@ -573,43 +573,7 @@
         "https://jp.godaddy.com/help/sitemaps/sitemap-index.xml",
         "https://kr.godaddy.com/help/sitemaps/sitemap-index.xml",
         "https://no.godaddy.com/help/sitemaps/sitemap-index.xml",
-        "https://sv.godaddy.com/help/sitemaps/sitemap-index.xml",
-        "https://www.godaddy.com/resources/au/sitemap_index.xml",
-        "https://www.godaddy.com/resources/au/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-au.xml",
-        "https://www.godaddy.com/resources/ae/sitemap_index.xml",
-        "https://www.godaddy.com/resources/ae/article_type-sitemap.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-en-ae.xml",
-        "https://www.godaddy.com/resources/ar-ae/sitemap_index.xml",
-        "https://www.godaddy.com/resources/ar-ae/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-ar-ae.xml",
-        "https://www.godaddy.com/resources/asia/sitemap_index.xml",
-        "https://www.godaddy.com/resources/asia/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-asia.xml",
-        "https://www.godaddy.com/resources/br/sitemap_index.xml",
-        "https://www.godaddy.com/resources/br/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-br.xml",
-        "https://www.godaddy.com/resources/ca/sitemap_index.xml",
-        "https://www.godaddy.com/resources/ca/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-ca.xml",
-        "https://www.godaddy.com/resources/latam/sitemap_index.xml",
-        "https://www.godaddy.com/resources/latam/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-latam.xml",
-        "https://www.godaddy.com/resources/es/sitemap_index.xml",
-        "https://www.godaddy.com/resources/es/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-es.xml",
-        "https://www.godaddy.com/resources/de/sitemap_index.xml",
-        "https://www.godaddy.com/resources/de/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-de.xml",
-        "https://www.godaddy.com/resources/in/sitemap_index.xml",
-        "https://www.godaddy.com/resources/in/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-in.xml",
-        "https://www.godaddy.com/resources/tr/sitemap_index.xml",
-        "https://www.godaddy.com/resources/tr/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-tr.xml",
-        "https://www.godaddy.com/resources/uk/sitemap_index.xml",
-        "https://www.godaddy.com/resources/uk/article-index.xml",
-        "https://www.godaddy.com/resources/hreflang-sitemap-gb.xml"
+        "https://sv.godaddy.com/help/sitemaps/sitemap-index.xml"
       ],
       "feeds": [],
       "candidates": [],
@@ -621,7 +585,7 @@
     },
     {
       "id": "hostinger",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -734,10 +698,12 @@
     },
     {
       "id": "siteground",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "unavailable",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.siteground.com/sitemap_index.xml"
+      ],
       "feeds": [],
       "candidates": [],
       "errors": [
@@ -748,7 +714,7 @@
     },
     {
       "id": "bluehost",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -761,7 +727,7 @@
     },
     {
       "id": "hostgator",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "robots_unavailable_or_disallowed",
       "sitemaps": [],
@@ -774,7 +740,7 @@
     },
     {
       "id": "kinsta",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 1,
       "status": "ok",
       "sitemaps": [
@@ -802,7 +768,7 @@
     },
     {
       "id": "ovhcloud",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -822,7 +788,7 @@
     },
     {
       "id": "contabo",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "unavailable",
       "sitemaps": [
@@ -840,7 +806,7 @@
     },
     {
       "id": "liquid-web",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
@@ -860,7 +826,7 @@
     },
     {
       "id": "hetzner",
-      "checked_at": "2026-12-30T14:31:17+00:00",
+      "checked_at": "2026-12-31T14:43:20+00:00",
       "offers": 0,
       "status": "no_extractable_offer",
       "sitemaps": [
