@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344" role="img" aria-labelledby="title desc">
+<title id="title">Two mailboxes, one renewal date</title><desc id="desc">The extra mailbox is paid from the day it is added through the remaining seven days in this example.</desc>
+<rect width="720" height="344" rx="20" fill="#10283f"/>
+<g font-family="Arial,sans-serif" fill="#fff">
+<text x="32" y="49" font-size="31" font-weight="700">Two inboxes, one renewal date</text>
+<g font-size="23" fill="#cae1f4"><text x="32" y="102">Trial starts</text><text x="676" y="102" text-anchor="end">Renewal</text></g>
+<path d="M36 114V199M510 114V283M674 114V309" stroke="#b7cfe5" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="36" y="126" width="638" height="59" rx="9" fill="#87edd3"/>
+<rect x="510" y="209" width="164" height="59" rx="9" fill="#ffd18f"/>
+<g font-size="26" font-weight="700"><text x="54" y="164" fill="#0b3543">First inbox included</text><text x="494" y="247" text-anchor="end">Add second inbox</text><text x="592" y="247" text-anchor="middle" fill="#412404">Paid</text></g>
+<path d="M510 283v9h164v-9" stroke="#ffd18f" fill="none" stroke-width="2"/>
+<text x="592" y="324" font-size="24" text-anchor="middle" fill="#ffd18f">7 days left</text><text x="36" y="322" font-size="21" fill="#bad3ec">Illustrative timing only</text></g></svg>
